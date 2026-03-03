@@ -1,0 +1,46 @@
+{
+  "name": "ghostty-opener",
+  "displayName": "Open in Ghostty",
+  "description": "Open any folder from the Explorer context menu in Ghostty terminal",
+  "version": "0.1.0",
+  "publisher": "PUBLISHER_ID_PLACEHOLDER",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": ["Other"],
+  "keywords": ["ghostty", "terminal", "open in terminal"],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/PLACEHOLDER/ghostty-opener"
+  },
+  "activationEvents": [],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "extension.openInGhostty",
+        "title": "Open in Ghostty"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "extension.openInGhostty",
+          "when": "explorerResourceIsFolder",
+          "group": "navigation@32"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "vscode:prepublish": "npm run compile"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.80.0",
+    "typescript": "^5.0.0"
+  }
+}
