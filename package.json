@@ -12,7 +12,7 @@
   "keywords": ["ghostty", "terminal", "open in terminal"],
   "repository": {
     "type": "git",
-    "url": "https://github.com/PLACEHOLDER/ghostty-opener"
+    "url": "https://github.com/Masterrar/ghostty-opener"
   },
   "activationEvents": [],
   "main": "./out/extension.js",
